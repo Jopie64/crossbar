@@ -69,10 +69,10 @@ Git tags and releases are created by maintainers only.
 
 Changes are proven with tests, in three visible CI steps: **green → red →
 green**. This confirms the baseline is healthy before your change, proves the
-new test actually catches the bug, and verifies the fix makes it pass. (What a
-"test" is depends on the project - unit tests, conformance test vectors, a build
-check; see [DEVELOPMENT.md](DEVELOPMENT.md). Purely editorial changes skip the
-red/green steps, but still start from an issue.)
+new test fails before the implementation, and verifies the change makes it pass.
+(What a "test" is depends on the project - unit tests, conformance test vectors,
+a build check; see [DEVELOPMENT.md](DEVELOPMENT.md). Purely editorial changes
+skip the red/green steps, but still start from an issue.)
 
 1. **Agree on the issue.** For a bug: agreement that the current behavior *is*
    wrong. For a feature: agreement on the new behavior.
